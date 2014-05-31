@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Morphing SVG</title>
+  <style>
+    body { background: #f8f9fa; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+    svg { width: 100px; cursor: pointer; }
+    path { transition: 0.4s; }
+    svg:hover #robot { d: path("M30 40 L50 60 L70 40 L60 20 L40 20 Z"); }
+  </style>
+</head>
+<body>
+  <svg viewBox="0 0 100 100">
+    <path id="robot" d="M30 30 L70 30 L70 70 L30 70 Z" fill="#3498db" stroke="#2c3e50" stroke-width="4"/>
+    <circle cx="40" cy="45" r="5" fill="white"/>
+    <circle cx="60" cy="45" r="5" fill="white"/>
+  </svg>
+</body>
+</html>
